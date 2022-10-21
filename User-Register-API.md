@@ -102,3 +102,5 @@ function my_init_api() {
 The Register API above already supports ACF. It will save all parameters that start with `acf_` using `update_field()`.
 
 But you need to add the fields into `ViewRegister.vue` manually just like our sample code at https://github.com/hrsetyono/wp-vue-boilerplate/blob/main/src/user/ViewRegister.vue
+
+All ACF's Validation won't work too. So you need to check that manually.
