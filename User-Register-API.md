@@ -5,7 +5,7 @@ This app needs these **two endpoints**:
 - `GET /register/nonce` - Get a nonce to validate request during submission
 - `POST /register` - Process the registration
 
-Here's the API code to be put inside your theme or plugin:
+Here's the API code to be put inside your theme or plugin. Feel free to modify the validations.
 
 ```php
 add_action('rest_api_init', 'my_init_api');
