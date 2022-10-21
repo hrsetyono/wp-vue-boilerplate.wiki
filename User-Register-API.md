@@ -3,9 +3,9 @@ WordPress doesn't have a native User Registration API, so we have to create our 
 This app needs these **two endpoints**:
 
 - `GET /register/nonce` - Get a nonce to validate request during submission
-- `POST /register` - Process the registration
+- `POST /register` - Process and validate the registration
 
-Here's the API code to be put inside your theme or plugin. Feel free to modify the validations.
+Here's the API code to be put inside your theme or plugin:
 
 ```php
 add_action('rest_api_init', 'my_init_api');
