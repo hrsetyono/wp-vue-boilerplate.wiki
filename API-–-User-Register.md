@@ -1,4 +1,4 @@
-For the registration form in this boilerplate to work, we need to create 2 custom endpoints:
+The Registration form in this boilerplate requires these 2 custom endpoints to work:
 
 - `GET /register/nonce` - Get a nonce to validate request during submission
 - `POST /register` - Process and validate the registration
