@@ -1,5 +1,3 @@
-## Custom API Endpoint
-
 We will learn how to create a custom API endpoint in WordPress.
 
 ### PUBLIC API
