@@ -1,6 +1,6 @@
 We will learn how to create a custom API endpoint in WordPress.
 
-### PUBLIC API
+## PUBLIC API
 
 Everyone can access it without login.
 
@@ -17,7 +17,7 @@ register_rest_route('my/v1', '/example-get/(?P<id>\d+)', [
 ]);
 ```
 
-### PRIVATE API
+## PRIVATE API
 
 This API will be rejected if you didn't pass in the access token via `Authorization` Header.
 
@@ -60,7 +60,7 @@ Authorization: Bearer InsertAccessTokenHere
 
 Check out [`/src/helpers.js`](https://github.com/hrsetyono/wp-vue-boilerplate/blob/main/src/helpers.js) where we implement this.
 
-### ⚠️ WARNING: Permission != Validation
+## ⚠️ WARNING: Permission != Validation
 
 A User with "Author" role should only be able to edit his/her own posts. But in API callback, they can edit everyone's post!
 
