@@ -37,6 +37,9 @@ register_rest_route('my/v1', '/example-post/(?P<id>\d+)', [
       'data2' => 'default value',
     ]);
 
+    // You can use get_current_user_id() if needed
+    // It will detect the Authorization header to see who is logged in.
+
     return $params;
   }
 ]);
