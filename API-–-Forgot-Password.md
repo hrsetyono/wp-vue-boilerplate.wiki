@@ -1,7 +1,7 @@
 The Forgot Password form in this boilerplate requires these 2 endpoints to work:
 
 - `POST /password/forgot` - Request an email containing a reset link.
-- `POST /password/reset` - Where the User will land after clicking the reset link. It contains a form to set the new password.
+- `POST /password/reset` - Sets the new password.
 
 Here's the API code to be put inside your theme or plugin:
 
